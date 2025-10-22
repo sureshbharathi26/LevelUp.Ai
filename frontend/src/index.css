@@ -1,0 +1,18 @@
+:root { font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif; }
+body { margin: 0; background: #0f172a; color: #e2e8f0; }
+a { color: #93c5fd; text-decoration: none; }
+nav { background: #111827; padding: 12px 20px; border-bottom: 1px solid #1f2937; }
+.container { max-width: 960px; margin: 20px auto; padding: 0 16px; }
+.card { background: #111827; border: 1px solid #1f2937; border-radius: 8px; padding: 16px; }
+.input, textarea, select {
+  width: 100%; padding: 10px; margin: 8px 0;
+  background: #0b1220; border: 1px solid #1f2937; color: #e2e8f0; border-radius: 6px;
+}
+button {
+  background: #2563eb; color: white; border: none; border-radius: 6px;
+  padding: 10px 16px; cursor: pointer;
+}
+button:disabled { background: #334155; cursor: not-allowed; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.tag { display: inline-block; background: #0b1220; border: 1px solid #1f2937; padding: 6px 10px; border-radius: 999px; margin: 6px 6px 0 0; }
+.hint { color: #9ca3af; font-size: 12px; }
